@@ -1,1 +1,21 @@
 
+[
+  {
+    "name": "WeTV Burmese TV Test Stream",
+    "group": "Myanmar",
+    "logo": "",
+    "url": "https://raw.githubusercontent.com/kko153132-source/channeld/main/Wetv1.mp4"
+  },
+  {
+    "name": "ChannelD Entertainment",
+    "group": "Myanmar",
+    "logo": "",
+    "url": "https://raw.githubusercontent.com/kko153132-source/channeld/main/Wetvnow.mp4"
+  },
+  {
+    "name": "ChannelD Drama Box",
+    "group": "Myanmar",
+    "logo": "",
+    "url": "https://raw.githubusercontent.com/kko153132-source/channeld/main/Crush.mp4"
+  }
+]
