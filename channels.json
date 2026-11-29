@@ -18,4 +18,16 @@
     "logo": "",
     "url": "https://raw.githubusercontent.com/kko153132-source/channeld/main/Crush.mp4"
   }
+  {
+    "name": "ChannelB",
+    "group": "Myanmar",
+    "logo": "",
+    "url": "https://example.com/channelb.mp4"
+  },
+  {
+    "name": "Kid TV",
+    "group": "Kids",
+    "logo": "",
+    "url": "https://example.com/kidtv.mp4"
+  }
 ]
